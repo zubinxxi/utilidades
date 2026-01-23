@@ -1,0 +1,31 @@
+[server]
+# Actualiza la app automáticamente al guardar cambios en el código
+runOnSave = true
+
+[client]
+# Oculta la barra de herramientas (los tres puntitos)
+# Opciones: "auto", "developer", "viewer", "minimal"
+toolbarMode = "auto"
+
+# Recomendado para producción: no muestra detalles técnicos de errores al usuario
+# Desactivar: false | Activar: true
+showErrorDetails = true
+
+[theme]
+base="dark"
+primaryColor="#07790c"
+
+# Aquí indicamos que use la familia que definiremos abajo
+font = "Nunito"
+
+# Definición de la fuente Nunito (Normal 400)
+[[theme.fontFaces]]
+family = "Nunito"
+url = "https://fonts.gstatic.com/s/nunito/v26/XRXV3I6Li01BKofINeaB.woff2"
+weight = 400
+
+# Definición de la fuente Nunito (Negrita 700)
+[[theme.fontFaces]]
+family = "Nunito"
+url = "https://fonts.gstatic.com/s/nunito/v26/XRXV3I6Li01BKofINeaB.woff2"
+weight = 700
