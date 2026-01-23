@@ -1,2 +1,7 @@
 streamlit
-ironpdf
+pymupdf  # Para comprimir PDFs
+Pillow   # Para comprimir imágenes
+moviepy  # Para comprimir video (requiere FFmpeg en el sistema)
+pydub    # Para comprimir audio (requiere FFmpeg)
+py7zr    # Para manejar archivos 7z
+rarfile  # Para manejar archivos RAR

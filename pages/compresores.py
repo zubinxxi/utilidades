@@ -10,7 +10,6 @@ t1, t2, t3, t4, t5 = st.tabs([
 ])
 
 with t1:
-    st.subheader("Compresor de PDF")
     compresor_pdf()
 
 with t2:

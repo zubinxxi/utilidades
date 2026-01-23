@@ -5,7 +5,7 @@ import streamlit as st
 st.set_page_config(
     page_title="Uilidades | Conversores y Compresores",
     page_icon="assets/favicon.ico",
-    layout='wide',
+    layout='centered',
     initial_sidebar_state="expanded"
 )
 
